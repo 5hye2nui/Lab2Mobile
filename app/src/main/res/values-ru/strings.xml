@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Арт-галерея</string>
+    <string name="button_previous">Назад</string>
+    <string name="button_next">Вперёд</string>
+
+    <!-- Artwork 1 -->
+    <string name="art_title_1">Тайная вечеря</string>
+    <string name="art_artist_1">Леонардо да Винчи</string>
+    <string name="art_year_1">1495-1498</string>
+
+    <!-- Artwork 2 -->
+    <string name="art_title_2">Мона Лиза</string>
+    <string name="art_artist_2">Леонардо да Винчи</string>
+    <string name="art_year_2">1503—1519</string>
+
+    <!-- Artwork 3 -->
+    <string name="art_title_3">Туринский автопортрет</string>
+    <string name="art_artist_3">Леонардо да Винчи</string>
+    <string name="art_year_3">1512</string>
+</resources>
